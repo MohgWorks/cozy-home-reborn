@@ -544,7 +544,7 @@ public class ModBlocks {
     // Helper Method for Register Block Method (Handles rarity dynamically)
     private static void registerBlockItems(String name, Block block) {
         Registry.register(BuiltInRegistries.ITEM, itemKey(name),
-                new CozyBlockItem(block, new Item.Properties().setId(itemKey(name)).useBlockDescriptionPrefix()));
+                new CozyBlockItem(block, net.luckystudio.cozyhome.util.CozyBurnables.fuel(name, new Item.Properties().setId(itemKey(name)).useBlockDescriptionPrefix())));
     }
 
     // Register Block Method
@@ -557,7 +557,7 @@ public class ModBlocks {
     // Helper Method for Register Block Method (Handles rarity dynamically)
     private static void registerDyedBlockItems(String name, Block block) {
         Registry.register(BuiltInRegistries.ITEM, itemKey(name),
-                new DyedBlockItem(block, new Item.Properties().setId(itemKey(name)).useBlockDescriptionPrefix()));
+                new DyedBlockItem(block, net.luckystudio.cozyhome.util.CozyBurnables.fuel(name, new Item.Properties().setId(itemKey(name)).useBlockDescriptionPrefix())));
     }
 
     // Registering Blocks

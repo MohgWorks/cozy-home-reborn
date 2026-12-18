@@ -1,3 +1,6 @@
 {
-  "parent": "cozyhome:item/template/template_sofa"
+  "parent": "cozyhome:item/template/template_sofa",
+  "textures": {
+    "particle": "cozyhome:block/sofa/warped_sofa"
+  }
 }

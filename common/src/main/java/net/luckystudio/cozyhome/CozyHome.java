@@ -32,6 +32,7 @@ public final class CozyHome {
         ModEntities.registerModEntities();
         ModBlockEntityTypes.registerBlockEntities();
         ModMenuTypes.register();
+        net.luckystudio.cozyhome.util.CozyBurnables.registerFlammables();
     }
 
     public static Identifier id(String path) {

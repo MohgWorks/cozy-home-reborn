@@ -1,0 +1,11 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "cozyhome:item/bamboo_sofa",
+    "model": {
+      "type": "cozyhome:furniture",
+      "kind": "sofa",
+      "texture": "cozyhome:textures/block/sofa/bamboo_sofa.png"
+    }
+  }
+}

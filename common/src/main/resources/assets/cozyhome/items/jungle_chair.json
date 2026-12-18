@@ -1,0 +1,11 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "cozyhome:item/jungle_chair",
+    "model": {
+      "type": "cozyhome:furniture",
+      "kind": "chair",
+      "texture": "cozyhome:textures/block/chair/jungle_chair.png"
+    }
+  }
+}

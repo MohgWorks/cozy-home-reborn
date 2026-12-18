@@ -1,0 +1,11 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "cozyhome:item/dark_oak_chair",
+    "model": {
+      "type": "cozyhome:furniture",
+      "kind": "chair",
+      "texture": "cozyhome:textures/block/chair/dark_oak_chair.png"
+    }
+  }
+}

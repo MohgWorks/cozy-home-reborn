@@ -1,0 +1,11 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "cozyhome:item/birch_wall_clock",
+    "model": {
+      "type": "cozyhome:furniture",
+      "kind": "wall_clock",
+      "texture": "cozyhome:textures/block/wall_clock/birch_wall_clock.png"
+    }
+  }
+}

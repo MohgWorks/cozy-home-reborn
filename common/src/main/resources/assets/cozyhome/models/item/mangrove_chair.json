@@ -1,3 +1,6 @@
 {
-  "parent": "cozyhome:item/template/template_chair"
+  "parent": "cozyhome:item/template/template_chair",
+  "textures": {
+    "particle": "cozyhome:block/chair/mangrove_chair"
+  }
 }

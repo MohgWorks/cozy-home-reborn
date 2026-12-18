@@ -1,0 +1,11 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "cozyhome:item/iron_chair",
+    "model": {
+      "type": "cozyhome:furniture",
+      "kind": "chair",
+      "texture": "cozyhome:textures/block/chair/iron_chair.png"
+    }
+  }
+}

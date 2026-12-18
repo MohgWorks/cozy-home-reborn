@@ -1,6 +1,7 @@
 {
   "parent": "cozyhome:block/bathtub/bathtub_2",
   "textures": {
-    "up": "minecraft:block/water_still"
+    "up": "minecraft:block/water_still",
+    "particle": "minecraft:block/water_still"
   }
 }

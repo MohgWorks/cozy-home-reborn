@@ -1,6 +1,1 @@
-{
-  "model": {
-    "type": "minecraft:model",
-    "model": "cozyhome:item/falling_liquid"
-  }
-}
+{"model":{"type":"minecraft:model","model":"cozyhome:block/stream_water_falling"}}

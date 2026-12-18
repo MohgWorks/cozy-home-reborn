@@ -1,6 +1,7 @@
 {
   "parent": "cozyhome:block/liquid/template_stream_falling",
   "textures": {
-    "all": "minecraft:block/lava_flow"
+    "all": "minecraft:block/lava_flow",
+    "particle": "minecraft:block/lava_flow"
   }
 }

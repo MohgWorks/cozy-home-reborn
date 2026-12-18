@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": "minecraft:sandstone",
+    "@": "minecraft:iron_nugget"
+  },
+  "pattern": [
+    "@",
+    "#"
+  ],
+  "result": {
+    "id": "cozyhome:sandstone_sink"
+  }
+}

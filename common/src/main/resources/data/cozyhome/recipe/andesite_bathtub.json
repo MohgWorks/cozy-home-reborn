@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": "minecraft:polished_andesite",
+    "@": "minecraft:iron_nugget"
+  },
+  "pattern": [
+    "@ ",
+    "##"
+  ],
+  "result": {
+    "id": "cozyhome:andesite_bathtub"
+  }
+}

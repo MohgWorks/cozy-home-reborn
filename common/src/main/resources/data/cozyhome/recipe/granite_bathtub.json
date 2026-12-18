@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": "minecraft:polished_granite",
+    "@": "minecraft:iron_nugget"
+  },
+  "pattern": [
+    "@ ",
+    "##"
+  ],
+  "result": {
+    "id": "cozyhome:granite_bathtub"
+  }
+}

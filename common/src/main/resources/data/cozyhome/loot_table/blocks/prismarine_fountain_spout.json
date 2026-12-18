@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "cozyhome:prismarine_fountain_spout"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "cozyhome:blocks/prismarine_fountain_spout"
+}

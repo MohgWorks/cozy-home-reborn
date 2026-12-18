@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "cozyhome:acacia_chair"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "cozyhome:blocks/acacia_chair"
+}

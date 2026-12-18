@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": "minecraft:crimson_fungus",
+    "@": "minecraft:crimson_nylium",
+    "C": "minecraft:flower_pot"
+  },
+  "pattern": [
+    "#",
+    "@",
+    "C"
+  ],
+  "result": {
+    "id": "cozyhome:crimson_lamp"
+  }
+}

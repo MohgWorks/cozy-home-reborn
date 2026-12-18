@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "cozyhome:calcite_bathtub",
+            "state": {
+              "part": "front"
+            }
+          },
+          "name": "cozyhome:calcite_bathtub"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "cozyhome:blocks/calcite_bathtub"
+}

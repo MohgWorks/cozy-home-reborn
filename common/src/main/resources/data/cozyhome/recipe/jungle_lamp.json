@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": "minecraft:white_wool",
+    "@": "minecraft:candle",
+    "C": "minecraft:jungle_planks"
+  },
+  "pattern": [
+    "#",
+    "@",
+    "C"
+  ],
+  "result": {
+    "id": "cozyhome:jungle_lamp"
+  }
+}

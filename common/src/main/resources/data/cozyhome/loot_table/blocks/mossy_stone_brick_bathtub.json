@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "cozyhome:mossy_stone_brick_bathtub",
+            "state": {
+              "part": "front"
+            }
+          },
+          "name": "cozyhome:mossy_stone_brick_bathtub"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "cozyhome:blocks/mossy_stone_brick_bathtub"
+}

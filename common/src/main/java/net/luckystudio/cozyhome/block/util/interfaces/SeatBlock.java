@@ -1,0 +1,41 @@
+package net.luckystudio.cozyhome.block.util.interfaces;
+
+import net.luckystudio.cozyhome.entity.ModEntities;
+import net.luckystudio.cozyhome.entity.custom.SeatEntity;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.level.block.state.properties.BlockStateProperties;
+import net.minecraft.world.InteractionResult;
+import net.minecraft.core.BlockPos;
+import net.minecraft.world.level.Level;
+
+public interface SeatBlock {
+
+        // This method is used to get the rotation of the player when sitting on the seat
+        float getSeatRotation(BlockState state, Level world, BlockPos pos);
+
+        // This method is used to get the height of the seat they are sitting on
+        float getSeatHeight(BlockState state);
+
+        // SIT DOWN BOI
+        static InteractionResult sitDown(BlockState state, Level world, BlockPos pos, Player player) {
+                if (world.isClientSide()) return InteractionResult.SUCCESS;
+                if (state.getBlock() instanceof SeatBlock seatBlock) {
+                        if (!state.getValue(BlockStateProperties.TRIGGERED)) {
+                                world.setBlockAndUpdate(pos, state.setValue(BlockStateProperties.TRIGGERED, true));
+                                // Creates a new entity
+                                SeatEntity seat = new SeatEntity(ModEntities.SEAT_ENTITY, world);
+                                // Sets it's location
+                                seat.setPos(pos.getX() + 0.5f, pos.getY(), pos.getZ() + 0.5f);
+
+                                seat.setYRot(seatBlock.getSeatRotation(state, world, pos));
+                                
+                                world.addFreshEntity(seat);
+
+                                player.startRiding(seat);
+                                return InteractionResult.SUCCESS;
+                        }
+                }
+                return InteractionResult.TRY_WITH_EMPTY_HAND;
+        }
+}

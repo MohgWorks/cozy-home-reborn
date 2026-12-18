@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": "minecraft:iron_block",
+    "@": "minecraft:lantern",
+    "C": "minecraft:iron_ingot"
+  },
+  "pattern": [
+    "#",
+    "@",
+    "C"
+  ],
+  "result": {
+    "id": "cozyhome:iron_lamp"
+  }
+}
